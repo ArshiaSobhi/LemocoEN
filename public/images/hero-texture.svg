@@ -1,0 +1,28 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="heroGlow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E0B878" stop-opacity="0.25"/>
+      <stop offset="60%" stop-color="#050608" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heroEdge" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F14"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#heroEdge)"/>
+  <circle cx="400" cy="200" r="420" fill="url(#heroGlow)"/>
+  <circle cx="1200" cy="150" r="250" fill="url(#heroGlow)" opacity="0.4"/>
+  <circle cx="200" cy="700" r="300" fill="url(#heroGlow)" opacity="0.2"/>
+  <g stroke="#1B1F28" stroke-width="0.5" opacity="0.35">
+    <path d="M0 80 H1440" />
+    <path d="M0 160 H1440" />
+    <path d="M0 240 H1440" />
+    <path d="M0 320 H1440" />
+    <path d="M0 400 H1440" />
+    <path d="M0 480 H1440" />
+    <path d="M0 560 H1440" />
+    <path d="M0 640 H1440" />
+    <path d="M0 720 H1440" />
+    <path d="M0 800 H1440" />
+  </g>
+</svg>
